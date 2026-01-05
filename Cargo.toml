@@ -16,7 +16,7 @@ clap = { version = "4.5", features = ["derive"] }
 image = { version = "0.25", features = ["rayon"] }
 opendal = { version = "0.55", features = ["services-fs", "services-http", "services-s3"] }
 ravif = { version = "0.12", features = ["asm"] }
-reqwest = "0.12"
+reqwest = "0.13"
 rgb = "0.8"
 serde = "1.0"
 tokio = { version = "1.48", features = ["full"] }
